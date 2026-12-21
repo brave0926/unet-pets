@@ -1,0 +1,111 @@
+EPOCHS=50 OUT=runs WORKERS=8
+unet | skips True | params 7,763,107 | device cuda | AMP True | train 3680 / test 3669 images | 128x128
+epoch   1/50 | train loss 0.6314 | mIoU 55.15% (pet 62.9 background 78.2 border 24.3) | pixel acc 79.93% | 5s
+epoch   2/50 | train loss 0.4784 | mIoU 58.91% (pet 67.5 background 81.2 border 28.1) | pixel acc 82.34% | 4s
+epoch   3/50 | train loss 0.4132 | mIoU 64.23% (pet 73.1 background 84.5 border 35.2) | pixel acc 85.50% | 4s
+epoch   4/50 | train loss 0.3679 | mIoU 66.91% (pet 73.6 background 85.2 border 42.0) | pixel acc 86.11% | 4s
+epoch   5/50 | train loss 0.3434 | mIoU 67.55% (pet 75.9 background 85.9 border 40.9) | pixel acc 86.98% | 4s
+epoch   6/50 | train loss 0.3273 | mIoU 66.88% (pet 74.3 background 85.0 border 41.3) | pixel acc 86.53% | 4s
+epoch   7/50 | train loss 0.3111 | mIoU 69.69% (pet 77.4 background 87.3 border 44.3) | pixel acc 87.93% | 4s
+epoch   8/50 | train loss 0.3030 | mIoU 68.96% (pet 77.9 background 87.2 border 41.8) | pixel acc 87.99% | 4s
+epoch   9/50 | train loss 0.2853 | mIoU 70.93% (pet 78.6 background 88.1 border 46.0) | pixel acc 88.59% | 4s
+epoch  10/50 | train loss 0.2744 | mIoU 70.76% (pet 78.0 background 87.9 border 46.4) | pixel acc 88.34% | 4s
+epoch  11/50 | train loss 0.2627 | mIoU 71.72% (pet 79.5 background 89.1 border 46.6) | pixel acc 89.17% | 4s
+epoch  12/50 | train loss 0.2517 | mIoU 72.50% (pet 79.7 background 89.0 border 48.9) | pixel acc 89.22% | 4s
+epoch  13/50 | train loss 0.2453 | mIoU 70.62% (pet 78.9 background 87.7 border 45.3) | pixel acc 88.59% | 4s
+epoch  14/50 | train loss 0.2383 | mIoU 72.37% (pet 79.2 background 88.6 border 49.3) | pixel acc 89.01% | 4s
+epoch  15/50 | train loss 0.2354 | mIoU 72.94% (pet 80.6 background 89.3 border 49.0) | pixel acc 89.55% | 4s
+epoch  16/50 | train loss 0.2252 | mIoU 73.12% (pet 80.8 background 89.3 border 49.2) | pixel acc 89.70% | 4s
+epoch  17/50 | train loss 0.2163 | mIoU 73.91% (pet 81.9 background 90.1 border 49.8) | pixel acc 90.26% | 4s
+epoch  18/50 | train loss 0.2118 | mIoU 73.71% (pet 81.4 background 89.7 border 50.0) | pixel acc 89.98% | 4s
+epoch  19/50 | train loss 0.2077 | mIoU 73.65% (pet 81.4 background 89.9 border 49.7) | pixel acc 90.09% | 4s
+epoch  20/50 | train loss 0.2022 | mIoU 73.38% (pet 80.7 background 89.2 border 50.2) | pixel acc 89.70% | 4s
+epoch  21/50 | train loss 0.1956 | mIoU 73.78% (pet 82.2 background 90.2 border 48.9) | pixel acc 90.36% | 4s
+epoch  22/50 | train loss 0.1938 | mIoU 73.65% (pet 81.5 background 89.9 border 49.5) | pixel acc 90.11% | 4s
+epoch  23/50 | train loss 0.1836 | mIoU 74.91% (pet 83.1 background 90.7 border 50.9) | pixel acc 90.77% | 4s
+epoch  24/50 | train loss 0.1810 | mIoU 75.24% (pet 83.0 background 90.6 border 52.1) | pixel acc 90.76% | 4s
+epoch  25/50 | train loss 0.1763 | mIoU 74.30% (pet 82.0 background 90.3 border 50.5) | pixel acc 90.42% | 4s
+epoch  26/50 | train loss 0.1721 | mIoU 75.51% (pet 83.0 background 90.7 border 52.8) | pixel acc 90.81% | 4s
+epoch  27/50 | train loss 0.1639 | mIoU 75.68% (pet 83.6 background 91.0 border 52.4) | pixel acc 91.03% | 4s
+epoch  28/50 | train loss 0.1600 | mIoU 74.96% (pet 83.0 background 90.6 border 51.3) | pixel acc 90.78% | 4s
+epoch  29/50 | train loss 0.1561 | mIoU 75.83% (pet 83.4 background 90.9 border 53.2) | pixel acc 90.95% | 4s
+epoch  30/50 | train loss 0.1534 | mIoU 75.03% (pet 82.9 background 90.5 border 51.7) | pixel acc 90.71% | 4s
+epoch  31/50 | train loss 0.1514 | mIoU 75.99% (pet 83.9 background 91.2 border 52.9) | pixel acc 91.17% | 4s
+epoch  32/50 | train loss 0.1487 | mIoU 75.26% (pet 83.2 background 90.7 border 51.9) | pixel acc 90.83% | 4s
+epoch  33/50 | train loss 0.1468 | mIoU 76.18% (pet 84.0 background 91.3 border 53.2) | pixel acc 91.26% | 4s
+epoch  34/50 | train loss 0.1410 | mIoU 76.57% (pet 84.1 background 91.3 border 54.3) | pixel acc 91.30% | 4s
+epoch  35/50 | train loss 0.1391 | mIoU 76.30% (pet 84.2 background 91.4 border 53.3) | pixel acc 91.32% | 4s
+epoch  36/50 | train loss 0.1356 | mIoU 76.30% (pet 84.2 background 91.4 border 53.3) | pixel acc 91.30% | 4s
+epoch  37/50 | train loss 0.1334 | mIoU 76.43% (pet 84.1 background 91.4 border 53.8) | pixel acc 91.28% | 4s
+epoch  38/50 | train loss 0.1316 | mIoU 76.41% (pet 84.3 background 91.4 border 53.5) | pixel acc 91.35% | 4s
+epoch  39/50 | train loss 0.1301 | mIoU 76.45% (pet 84.3 background 91.3 border 53.7) | pixel acc 91.32% | 4s
+epoch  40/50 | train loss 0.1276 | mIoU 76.55% (pet 84.3 background 91.4 border 53.9) | pixel acc 91.33% | 4s
+epoch  41/50 | train loss 0.1264 | mIoU 76.56% (pet 84.3 background 91.5 border 53.9) | pixel acc 91.36% | 4s
+epoch  42/50 | train loss 0.1252 | mIoU 76.34% (pet 84.3 background 91.4 border 53.3) | pixel acc 91.33% | 4s
+epoch  43/50 | train loss 0.1242 | mIoU 76.47% (pet 84.3 background 91.5 border 53.6) | pixel acc 91.34% | 4s
+epoch  44/50 | train loss 0.1235 | mIoU 76.33% (pet 84.2 background 91.4 border 53.4) | pixel acc 91.27% | 4s
+epoch  45/50 | train loss 0.1226 | mIoU 76.24% (pet 84.2 background 91.4 border 53.1) | pixel acc 91.27% | 4s
+epoch  46/50 | train loss 0.1218 | mIoU 76.27% (pet 84.3 background 91.4 border 53.1) | pixel acc 91.30% | 4s
+epoch  47/50 | train loss 0.1215 | mIoU 76.42% (pet 84.3 background 91.4 border 53.5) | pixel acc 91.31% | 4s
+epoch  48/50 | train loss 0.1212 | mIoU 76.33% (pet 84.3 background 91.4 border 53.3) | pixel acc 91.29% | 4s
+epoch  49/50 | train loss 0.1210 | mIoU 76.38% (pet 84.3 background 91.4 border 53.5) | pixel acc 91.29% | 4s
+epoch  50/50 | train loss 0.1209 | mIoU 76.31% (pet 84.2 background 91.4 border 53.3) | pixel acc 91.28% | 4s
+Done in 3.3 min. Final test mIoU: 76.31%  -> runs/unet/
+unet_noskip | skips False | params 7,763,107 | device cuda | AMP True | train 3680 / test 3669 images | 128x128
+epoch   1/50 | train loss 0.6710 | mIoU 43.27% (pet 56.8 background 73.0 border 0.0) | pixel acc 75.83% | 5s
+epoch   2/50 | train loss 0.5334 | mIoU 49.76% (pet 65.1 background 80.5 border 3.7) | pixel acc 80.43% | 4s
+epoch   3/50 | train loss 0.4608 | mIoU 50.57% (pet 63.5 background 82.0 border 6.2) | pixel acc 80.12% | 5s
+epoch   4/50 | train loss 0.4135 | mIoU 58.67% (pet 68.3 background 81.7 border 26.1) | pixel acc 82.33% | 5s
+epoch   5/50 | train loss 0.3883 | mIoU 63.95% (pet 73.4 background 85.1 border 33.3) | pixel acc 85.16% | 4s
+epoch   6/50 | train loss 0.3700 | mIoU 63.34% (pet 73.7 background 85.0 border 31.4) | pixel acc 85.32% | 4s
+epoch   7/50 | train loss 0.3538 | mIoU 60.82% (pet 71.8 background 84.5 border 26.2) | pixel acc 84.47% | 4s
+epoch   8/50 | train loss 0.3479 | mIoU 63.61% (pet 74.4 background 85.8 border 30.6) | pixel acc 85.90% | 4s
+epoch   9/50 | train loss 0.3206 | mIoU 65.71% (pet 75.3 background 86.3 border 35.6) | pixel acc 86.31% | 4s
+epoch  10/50 | train loss 0.3117 | mIoU 66.63% (pet 75.0 background 86.2 border 38.7) | pixel acc 86.36% | 4s
+epoch  11/50 | train loss 0.2959 | mIoU 64.29% (pet 72.6 background 85.4 border 34.8) | pixel acc 85.38% | 4s
+epoch  12/50 | train loss 0.2814 | mIoU 68.72% (pet 76.8 background 87.6 border 41.7) | pixel acc 87.29% | 4s
+epoch  13/50 | train loss 0.2744 | mIoU 65.37% (pet 74.6 background 85.1 border 36.4) | pixel acc 86.19% | 4s
+epoch  14/50 | train loss 0.2625 | mIoU 67.77% (pet 76.2 background 86.1 border 41.0) | pixel acc 86.49% | 4s
+epoch  15/50 | train loss 0.2542 | mIoU 68.63% (pet 77.8 background 88.0 border 40.2) | pixel acc 87.82% | 4s
+epoch  16/50 | train loss 0.2469 | mIoU 70.12% (pet 78.5 background 88.4 border 43.6) | pixel acc 88.22% | 4s
+epoch  17/50 | train loss 0.2385 | mIoU 69.96% (pet 79.6 background 88.9 border 41.4) | pixel acc 88.67% | 4s
+epoch  18/50 | train loss 0.2276 | mIoU 70.14% (pet 79.2 background 88.6 border 42.5) | pixel acc 88.49% | 4s
+epoch  19/50 | train loss 0.2242 | mIoU 69.33% (pet 78.8 background 88.8 border 40.3) | pixel acc 88.42% | 4s
+epoch  20/50 | train loss 0.2134 | mIoU 69.80% (pet 80.3 background 88.9 border 40.2) | pixel acc 88.81% | 4s
+epoch  21/50 | train loss 0.2023 | mIoU 70.12% (pet 79.5 background 88.7 border 42.2) | pixel acc 88.48% | 4s
+epoch  22/50 | train loss 0.2018 | mIoU 71.26% (pet 80.0 background 89.2 border 44.6) | pixel acc 88.97% | 4s
+epoch  23/50 | train loss 0.1858 | mIoU 71.20% (pet 80.1 background 89.1 border 44.5) | pixel acc 88.84% | 4s
+epoch  24/50 | train loss 0.1877 | mIoU 70.01% (pet 77.8 background 88.5 border 43.7) | pixel acc 87.85% | 4s
+epoch  25/50 | train loss 0.1763 | mIoU 71.22% (pet 80.5 background 89.5 border 43.7) | pixel acc 89.18% | 4s
+epoch  26/50 | train loss 0.1699 | mIoU 72.26% (pet 80.5 background 89.7 border 46.6) | pixel acc 89.24% | 4s
+epoch  27/50 | train loss 0.1658 | mIoU 71.34% (pet 80.2 background 89.4 border 44.5) | pixel acc 89.00% | 4s
+epoch  28/50 | train loss 0.1560 | mIoU 71.71% (pet 81.2 background 89.7 border 44.3) | pixel acc 89.41% | 4s
+epoch  29/50 | train loss 0.1523 | mIoU 72.35% (pet 81.3 background 89.9 border 45.8) | pixel acc 89.51% | 4s
+epoch  30/50 | train loss 0.1463 | mIoU 72.32% (pet 81.0 background 89.8 border 46.1) | pixel acc 89.40% | 4s
+epoch  31/50 | train loss 0.1420 | mIoU 72.21% (pet 81.1 background 89.8 border 45.7) | pixel acc 89.36% | 4s
+epoch  32/50 | train loss 0.1380 | mIoU 72.15% (pet 81.5 background 89.8 border 45.1) | pixel acc 89.55% | 4s
+epoch  33/50 | train loss 0.1326 | mIoU 72.34% (pet 81.5 background 89.9 border 45.6) | pixel acc 89.59% | 4s
+epoch  34/50 | train loss 0.1305 | mIoU 72.39% (pet 81.2 background 89.9 border 46.1) | pixel acc 89.47% | 4s
+epoch  35/50 | train loss 0.1263 | mIoU 72.58% (pet 81.6 background 90.0 border 46.1) | pixel acc 89.61% | 4s
+epoch  36/50 | train loss 0.1237 | mIoU 72.34% (pet 81.6 background 89.9 border 45.5) | pixel acc 89.59% | 4s
+epoch  37/50 | train loss 0.1205 | mIoU 72.76% (pet 81.2 background 90.0 border 47.1) | pixel acc 89.51% | 4s
+epoch  38/50 | train loss 0.1176 | mIoU 72.22% (pet 81.5 background 89.9 border 45.3) | pixel acc 89.55% | 4s
+epoch  39/50 | train loss 0.1146 | mIoU 72.35% (pet 81.3 background 89.9 border 45.8) | pixel acc 89.47% | 4s
+epoch  40/50 | train loss 0.1120 | mIoU 72.48% (pet 81.4 background 90.0 border 46.0) | pixel acc 89.55% | 4s
+epoch  41/50 | train loss 0.1109 | mIoU 72.29% (pet 81.4 background 89.9 border 45.6) | pixel acc 89.52% | 4s
+epoch  42/50 | train loss 0.1089 | mIoU 72.33% (pet 81.2 background 89.9 border 45.9) | pixel acc 89.44% | 4s
+epoch  43/50 | train loss 0.1075 | mIoU 72.40% (pet 81.2 background 89.9 border 46.1) | pixel acc 89.46% | 4s
+epoch  44/50 | train loss 0.1064 | mIoU 72.27% (pet 81.3 background 89.9 border 45.7) | pixel acc 89.45% | 4s
+epoch  45/50 | train loss 0.1051 | mIoU 72.16% (pet 81.3 background 89.9 border 45.3) | pixel acc 89.47% | 4s
+epoch  46/50 | train loss 0.1048 | mIoU 72.19% (pet 81.3 background 89.9 border 45.4) | pixel acc 89.47% | 4s
+epoch  47/50 | train loss 0.1039 | mIoU 72.29% (pet 81.3 background 89.9 border 45.7) | pixel acc 89.47% | 4s
+epoch  48/50 | train loss 0.1035 | mIoU 72.28% (pet 81.2 background 89.9 border 45.7) | pixel acc 89.46% | 4s
+epoch  49/50 | train loss 0.1033 | mIoU 72.31% (pet 81.2 background 89.9 border 45.8) | pixel acc 89.45% | 4s
+epoch  50/50 | train loss 0.1032 | mIoU 72.23% (pet 81.2 background 89.9 border 45.6) | pixel acc 89.45% | 4s
+Done in 3.4 min. Final test mIoU: 72.23%  -> runs/unet_noskip/
+| Model | Params | Final mIoU (%) | IoU pet | IoU background | IoU border | Pixel acc (%) | Time (min) |
+|-------|--------|----------------|---------|----------------|------------|---------------|------------|
+| U-Net (with skips) | 7,763,107 | **76.31** | 84.22 | 91.41 | 53.29 | 91.28 | 3.3 |
+| U-Net without skips | 7,763,107 | **72.23** | 81.20 | 89.90 | 45.58 | 89.45 | 3.4 |
+
+Saved runs/curves.png and runs/results.md
